@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% include seo.html %}
+    <base target="_blank">
+    <link rel="icon" href="images/favicon.ico">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="manifest" href="images/site.webmanifest">
+    <link rel="stylesheet" href="assets/css/academicons.min.css">
+    <link rel="stylesheet" href="assets/css/homepage.css">
+    <script>
+      try {
+        if (localStorage.getItem('academic-theme') === 'dark') {
+          document.documentElement.dataset.theme = 'dark';
+        }
+      } catch (_) {}
+    </script>
+    <script src="assets/js/homepage.js" defer></script>
+    <script src="assets/js/whale-background.js" defer></script>
+  </head>
+  <body>
+    <canvas id="whale-water" aria-hidden="true"></canvas>
+    <div class="reading-progress" aria-hidden="true"></div>
+    <header class="glass-header">
+      <a class="glass-monogram" href="#about-me" target="_self" aria-label="Homepage"><canvas width="96" height="96" aria-hidden="true"></canvas></a>
+      <nav class="glass-nav" aria-label="Main navigation">
+        <span class="glass-nav-indicator" aria-hidden="true"></span>
+        {% for link in site.data.navigation.main %}
+          <a href="{{ link.url | remove_first: '/' }}" target="_self"{% if forloop.first %} aria-current="location"{% endif %}>{{ link.title }}</a>
+        {% endfor %}
+      </nav>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark theme">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20.5 13A8.5 8.5 0 0 1 11 3.5 8.5 8.5 0 1 0 20.5 13Z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg>
+      </button>
+    </header>
+
+    <main id="academic-content">
+      {{ content }}
+    </main>
+
+    <footer class="mountain-footer">
+      <div class="mountain-stage">
+        <img class="mountain-img" src="images/homepage-template/background-1440.webp" alt="" loading="lazy" decoding="async">
+        <div class="mountain-content">
+          <h2>Life is a journey, keep calm and carry on. :)</h2>
+          <div class="mountain-actions">
+            <a class="mountain-cta" href="mailto:{{ site.author.email }}" target="_self">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+              Get in Touch
+            </a>
+            <a class="mountain-cta" href="https://destroy.spritefusion.com/?from=badge&amp;url={{ 'https://tymiracle.top/' | url_encode }}" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9-11a.5.5 0 0 1 .87.43l-1.69 6.19A1 1 0 0 0 12.36 9H20a1 1 0 0 1 .78 1.63l-9 11a.5.5 0 0 1-.87-.43l1.69-6.19A1 1 0 0 0 11.64 14Z"/></svg>
+              Destroy this website
+            </a>
+          </div>
+          <p class="mountain-footnote">{{ site.author.name }} ｜ <span lang="zh-Hans">齐天宇</span></p>
+        </div>
+      </div>
+    </footer>
+
+    <button id="backToTop" class="theme-toggle" type="button" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg>
+    </button>
+    <dialog id="figure-view" aria-label="Publication figure">
+      <form method="dialog"><button autofocus aria-label="Close figure">×</button></form>
+      <img alt="">
+    </dialog>
+
+    {% if site.google_analytics_id %}{% include analytics.html %}{% endif %}
+  </body>
+</html>

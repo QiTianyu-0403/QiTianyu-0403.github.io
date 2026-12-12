@@ -1,0 +1,25 @@
+{% assign author = site.author %}
+<aside class="profile-aside" itemscope itemtype="https://schema.org/Person">
+  <div class="portrait-frame">
+    <img class="portrait" src="{{ author.avatar }}" alt="{{ author.name }}" width="512" height="512" itemprop="image">
+    <nav class="portrait-dock" aria-label="Contact and profiles">
+      {% if author.email %}
+        <a href="mailto:{{ author.email }}" target="_self" data-hint="Email" aria-label="Email"><span class="icon-solid" aria-hidden="true">&#xf0e0;</span></a>
+      {% endif %}
+      {% if author.github %}
+        <a href="https://github.com/{{ author.github }}" rel="noopener noreferrer" data-hint="Github" aria-label="Github"><span class="icon-brand" aria-hidden="true">&#xf09b;</span></a>
+      {% endif %}
+      {% if author.googlescholar %}
+        <a href="{{ author.googlescholar }}" rel="noopener noreferrer" data-hint="Google Scholar" aria-label="Google Scholar"><span class="icon-solid" aria-hidden="true">&#xf19d;</span></a>
+      {% endif %}
+      {% if author.orcid %}
+        <a href="{{ author.orcid }}" rel="noopener noreferrer" data-hint="ORCID" aria-label="ORCID"><span class="ai ai-orcid" aria-hidden="true"></span></a>
+      {% endif %}
+    </nav>
+  </div>
+  <div class="profile-meta">
+    {% if author.bio %}<p>{{ author.bio }}</p>{% endif %}
+    {% if site.description %}<p>{{ site.description }}</p>{% endif %}
+    {% if author.location %}<p><span class="icon-solid" aria-hidden="true">&#xf3c5;</span> {{ author.location }}</p>{% endif %}
+  </div>
+</aside>
