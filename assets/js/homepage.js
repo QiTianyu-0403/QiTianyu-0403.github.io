@@ -76,6 +76,38 @@
   resize();
   update();
 
+  const copyEmail = content.querySelector('.portrait-email-copy');
+  if (copyEmail) {
+    const status = content.querySelector('.portrait-copy-status');
+    let statusTimer;
+    copyEmail.addEventListener('click', async () => {
+      let copied = false;
+      try {
+        await navigator.clipboard.writeText(copyEmail.dataset.email);
+        copied = true;
+      } catch (_) {
+        // The Clipboard API requires a secure origin.
+        const field = document.createElement('textarea');
+        field.value = copyEmail.dataset.email;
+        field.readOnly = true;
+        field.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
+        document.body.append(field);
+        field.select();
+        try {
+          copied = document.execCommand('copy');
+        } catch (_) {
+          // The browser can also block the fallback.
+        } finally {
+          field.remove();
+          copyEmail.focus({ preventScroll: true });
+        }
+      }
+      clearTimeout(statusTimer);
+      status.textContent = copied ? 'Email copied' : 'Could not copy email';
+      statusTimer = setTimeout(() => { status.textContent = ''; }, 2000);
+    });
+  }
+
   for (const surface of document.querySelectorAll('.glass-nav, .theme-toggle, .mountain-cta')) {
     surface.addEventListener('pointermove', event => {
       if (event.pointerType !== 'mouse' || reduced.matches) return;

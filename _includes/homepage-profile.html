@@ -4,22 +4,45 @@
     <img class="portrait" src="{{ author.avatar }}" alt="{{ author.name }}" width="512" height="512" itemprop="image">
     <nav class="portrait-dock" aria-label="Contact and profiles">
       {% if author.email %}
-        <a href="mailto:{{ author.email }}" target="_self" data-hint="Email" aria-label="Email"><span class="icon-solid" aria-hidden="true">&#xf0e0;</span></a>
+        <button class="portrait-email-copy" type="button" data-email="{{ author.email | escape }}" data-hint="Copy email" aria-label="Copy email">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="5" width="18" height="14" rx="2"/>
+            <path d="m3 7 9 6 9-6"/>
+          </svg>
+        </button>
+      {% endif %}
+      <a href="https://www.xiaohongshu.com/user/profile/60da6aaf0000000020027b21" target="_blank" rel="noopener noreferrer" data-hint="RedNote" aria-label="Xiaohongshu">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 6h1.2l1.4-2.1A2 2 0 0 1 10.3 3h3.4a2 2 0 0 1 1.7.9L16.8 6H18a4 4 0 0 1 4 4v6.5a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V10a4 4 0 0 1 4-4Z"/>
+          <path fill="currentColor" stroke="none" d="M12 17.6c-1.2-1-5-3.4-5-6a2.8 2.8 0 0 1 5-1.7 2.8 2.8 0 0 1 5 1.7c0 2.6-3.8 5-5 6Z"/>
+        </svg>
+      </a>
+      {% if author.googlescholar %}
+        <a href="{{ author.googlescholar }}" target="_blank" rel="noopener noreferrer" data-hint="Google Scholar" aria-label="Google Scholar">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 3 1.5 9 12 15 22.5 9 12 3Z"/>
+            <path d="M5 12.1v4.2c0 1.2 3.1 3.2 7 3.2s7-2 7-3.2v-4.2l-7 4-7-4Z"/>
+          </svg>
+        </a>
       {% endif %}
       {% if author.github %}
-        <a href="https://github.com/{{ author.github }}" rel="noopener noreferrer" data-hint="Github" aria-label="Github"><span class="icon-brand" aria-hidden="true">&#xf09b;</span></a>
-      {% endif %}
-      {% if author.googlescholar %}
-        <a href="{{ author.googlescholar }}" rel="noopener noreferrer" data-hint="Google Scholar" aria-label="Google Scholar"><span class="icon-solid" aria-hidden="true">&#xf19d;</span></a>
+        <a href="https://github.com/{{ author.github }}" target="_blank" rel="noopener noreferrer" data-hint="GitHub" aria-label="GitHub">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 .5C5.7.5.6 5.6.6 11.9c0 5 3.3 9.3 7.9 10.8.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 .1 2.2.1 2.7-.4.1-.8.4-1.4.7-1.7-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.6.1-3.1 0 0 1-.3 3.2 1.2.9-.3 1.9-.4 2.9-.4s2 .1 2.9.4c2.2-1.5 3.2-1.2 3.2-1.2.6 1.5.2 2.8.1 3.1.7.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.8C23.4 5.6 18.3.5 12 .5Z"/>
+          </svg>
+        </a>
       {% endif %}
       {% if author.orcid %}
-        <a href="{{ author.orcid }}" rel="noopener noreferrer" data-hint="ORCID" aria-label="ORCID"><span class="ai ai-orcid" aria-hidden="true"></span></a>
+        <a href="{{ author.orcid }}" target="_blank" rel="noopener noreferrer" data-hint="ORCID" aria-label="ORCID"><span class="ai ai-orcid" aria-hidden="true"></span></a>
       {% endif %}
+      {% if author.email %}<span class="portrait-copy-status" role="status"></span>{% endif %}
     </nav>
   </div>
   <div class="profile-meta">
-    {% if author.bio %}<p>{{ author.bio }}</p>{% endif %}
+    {% if author.email %}<p class="profile-email"><a href="mailto:{{ author.email }}" target="_self">{{ author.email }}</a></p>{% endif %}
+    {% if author.bio or author.location %}
+      <p class="profile-location"><span class="icon-solid" aria-hidden="true">&#xf3c5;</span> {{ author.bio }}{% if author.bio and author.location %}, {% endif %}{{ author.location }}</p>
+    {% endif %}
     {% if site.description %}<p>{{ site.description }}</p>{% endif %}
-    {% if author.location %}<p><span class="icon-solid" aria-hidden="true">&#xf3c5;</span> {{ author.location }}</p>{% endif %}
   </div>
 </aside>

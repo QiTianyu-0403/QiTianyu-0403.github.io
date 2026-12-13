@@ -1,6 +1,6 @@
 # main links links
 main:
-  - title: "About Me"
+  - title: "About"
     url: "/#about-me"
   
   - title: "News"
@@ -12,7 +12,7 @@ main:
   # - title: "Projects"
   #   url: "/#-projects"
 
-  - title: "Honors and Awards"
+  - title: "Awards"
     url: "/#-honors-and-awards"
 
   - title: "Educations"
@@ -21,7 +21,7 @@ main:
   - title: "Skills"
     url: "/#-skills"
 
-  - title: "Internships and Experiences"
+  - title: "Experiences"
     url: "/#-internships-and-experiences"
 
   - title: "Links"
