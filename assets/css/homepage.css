@@ -117,8 +117,7 @@ body {--edge:32px;padding:0 var(--edge)}
 .portrait-dock {position:absolute;inset:auto 5% 5%;display:flex;align-items:center;justify-content:space-evenly;padding:5px;border-radius:40px;color:white;}
 body .portrait-dock :is(a,button) {position:relative;color:white;display:grid;place-items:center;flex:1;min-width:0;aspect-ratio:1;border-radius:50%;text-decoration:none;transition:background .2s,transform .25s var(--ease)}
 .portrait-dock button {padding:0;border:0;background:transparent}
-.portrait-dock :is(svg,.ai) {width:18px;height:18px;filter:drop-shadow(0 1px 2px #0003)}
-.portrait-dock .ai {font-size:18px;text-align:center}
+.portrait-dock svg {width:18px;height:18px;filter:drop-shadow(0 1px 2px #0003)}
 .portrait-dock :is(a,button):is(:hover,:focus-visible) {background:#ffffff42;transform:translateY(-2px)}
 .portrait-dock [data-hint]::after {content:attr(data-hint);position:absolute;bottom:calc(100% + 13px);left:50%;transform:translate(-50%,4px);padding:5px 11px;background:#161616e6;color:white;border-radius:8px;white-space:nowrap;font:12px/1.6 var(--site-font);opacity:0;pointer-events:none;transition:.2s}
 .portrait-dock [data-hint]:is(:hover,:focus-visible)::after {opacity:1;transform:translate(-50%,0)}
@@ -232,7 +231,7 @@ body .glass-nav a {min-height:36px}
 @media (max-width:700px) {
   .portrait-dock {position:relative;inset:auto;margin:10px auto 0;padding:2px 5px;max-width:264px;--frost-tint:var(--glass)}
   body .portrait-dock :is(a,button) {color:var(--ink);min-height:40px;aspect-ratio:auto}
-  .portrait-dock :is(svg,.ai) {width:18px;height:18px;filter:none}
+  .portrait-dock svg {filter:none}
   .profile-meta {margin-top:6px}
 }
 @media(prefers-reduced-motion:reduce){.profile * {animation:none!important}}
@@ -556,6 +555,16 @@ body .glass-nav a { padding-inline: 11px; }
 .paper-box-text { min-width: 0; }
 .paper-box-text p { margin: 2px 0; color: var(--secondary); font-size: 14px; line-height: 1.55; }
 .paper-box-text p:last-child { color: var(--muted); font-size: 13px; }
+.publication-author { white-space: nowrap; }
+#academic-content .publication-author img {
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  margin-inline-end: 4px;
+  border-radius: 50%;
+  object-fit: cover;
+  vertical-align: -3px;
+}
 #academic-content .paper-box-text p:first-child a {
   color: var(--ink);
   font-size: 17px;

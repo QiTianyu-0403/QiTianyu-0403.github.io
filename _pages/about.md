@@ -39,6 +39,7 @@ I am active on [![Zhihu](https://img.shields.io/badge/-Zhihu-333333?style=flat&l
 ## News
 {: id="-news"}
 
+- <time datetime="2026-12-07">2026.12.07</time> <span>🎉 Our paper **"World-to-Wrist: Task-Conditioned Future Wrist Modeling for Fine-Grained Robot Manipulation"** has been accepted by **AAAI 2027**.</span>
 - <time datetime="2026-10-22">2026.10.22</time> <span>🎉 Our paper **"Lorica: A Synergistic Fine-Tuning Framework for Advancing Personalized Adversarial Robustness"** has been accepted by **IEEE Transactions on Mobile Computing (TMC)**.</span>
 - <time datetime="2026-10-21">2026.10.21</time> <span>🌟 I was selected for the **Young Elite Scientists Sponsorship Program by the China Association for Science and Technology (CAST)**.</span>
 - <time datetime="2026-02-28">2026.02.28</time> <span>🎉 Our paper **"Radiant: Large-Scale 3D Gaussian Rendering Based on a Hierarchical Framework"** has been accepted by **IEEE Transactions on Services Computing (TSC)**.</span>
@@ -58,32 +59,35 @@ I am active on [![Zhihu](https://img.shields.io/badge/-Zhihu-333333?style=flat&l
 
 </section>
 
+{% capture publication_author %}<strong class="publication-author"><img src="{{ site.author.avatar | escape }}" width="15" height="15" alt="">{{ site.author.name | escape }}</strong>{% endcapture %}
+
 <section class="reading-section" aria-labelledby="-publications" markdown="1">
 
 ## Publications
 {: id="-publications"}
+
+### Articles
+{: id="-articles-denotes-equal-contribution"}
+
 <ul class="paper-key" aria-label="Publication symbols">
   <li><svg viewBox="0 0 24 24" role="img" aria-label="*"><path pathLength="1" d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9"/></svg> Equal contribution</li>
   <li><svg viewBox="0 0 24 24" role="img" aria-label="†"><path d="M12 3v18M5.5 9h13"/></svg> Corresponding author</li>
 </ul>
 
-### Articles(* denotes equal contribution)
-{: id="-articles-denotes-equal-contribution"}
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><button class="zoom-figure" type="button" aria-label="Enlarge publication figure"><img src='images/fig.010.png' alt="" loading="lazy" decoding="async"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 5h5v5M19 5l-6 6M5 14v5h5M5 19l6-6"/></svg></span></button></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><button class="zoom-figure" type="button" aria-label="Enlarge publication figure"><img src='images/fig.010.png' alt="" loading="lazy" decoding="async"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 5h5v5M19 5l-6 6M5 14v5h5M5 19l6-6"/></svg></span></button></div></div>
 <div class='paper-box-text' markdown="1">
 
 **[World-to-Wrist: Task-Conditioned Future Wrist Modeling for Fine-Grained Robot Manipulation](https://arxiv.org/abs/2608.05369)**
 
 ---
 
-Arxiv
+2027 AAAI Conference on Artificial Intelligence
 
-|2026-08|<a href="https://yyyyu120.github.io/W2-VLA/" target="_blank"><b>Demo</b></a>|
+|CCF-A|2026-12|<a href="https://yyyyu120.github.io/W2-VLA/" target="_blank"><b>Demo</b></a>|
 
 ---
 
-Yuhao Pan, Haosong Peng, Zhengshen Zhang, Zhengyang Yan, Yalun Dai, Fushuo Huo, Chujie Wang, **Tianyu Qi**, Xiucheng Wang, Nan Cheng, Wenchao Xu
+Yuhao Pan<sup title="Equal contribution">&#42;</sup>, Haosong Peng<sup title="Equal contribution">&#42;</sup>, Zhengyang Yan, Yalun Dai, Fushuo Huo, Chujie Wang, {{ publication_author }}, Xiucheng Wang, Nan Cheng, Zhengshen Zhang<sup title="Corresponding author">†</sup>, Wenchao Xu<sup title="Corresponding author">†</sup>
 </div>
 </div>
 
@@ -101,7 +105,7 @@ Yuhao Pan, Haosong Peng, Zhengshen Zhang, Zhengyang Yan, Yalun Dai, Fushuo Huo, 
 
 ---
 
-**Tianyu Qi**, Lei Xue, Yufeng Zhan, Xiaobo Ma
+{{ publication_author }}, Lei Xue, Yufeng Zhan<sup title="Corresponding author">†</sup>, Xiaobo Ma
 </div>
 </div>
 
@@ -119,7 +123,7 @@ Yuhao Pan, Haosong Peng, Zhengshen Zhang, Zhengyang Yan, Yalun Dai, Fushuo Huo, 
 
 ---
 
-Haosong Peng, Hao Li, Yalun Dai, Yushi Lan, Yihang Luo, **Tianyu Qi**, Zhengshen Zhang, Yufeng Zhan, Junfei Zhang, Wenchao Xu, Ziwei Liu
+Haosong Peng<sup title="Equal contribution">&#42;</sup>, Hao Li<sup title="Equal contribution">&#42;</sup>, Yalun Dai, Yushi Lan, Yihang Luo, {{ publication_author }}, Zhengshen Zhang, Yufeng Zhan<sup title="Corresponding author">†</sup>, Junfei Zhang<sup title="Corresponding author">†</sup>, Wenchao Xu<sup title="Corresponding author">†</sup>, Ziwei Liu
 </div>
 </div>
 
@@ -137,7 +141,7 @@ Haosong Peng, Hao Li, Yalun Dai, Yushi Lan, Yihang Luo, **Tianyu Qi**, Zhengshen
 
 ---
 
-Haosong Peng\*, **Tianyu Qi\***, Yufeng Zhan, Hao Li, Yalun Dai, Yuanqing Xia
+Haosong Peng<sup title="Equal contribution">&#42;</sup>, {{ publication_author }}<sup title="Equal contribution">&#42;</sup>, Yufeng Zhan<sup title="Corresponding author">†</sup>, Hao Li, Yalun Dai, Yuanqing Xia
 </div>
 </div>
 
@@ -153,7 +157,7 @@ Haosong Peng\*, **Tianyu Qi\***, Yufeng Zhan, Hao Li, Yalun Dai, Yuanqing Xia
 
 |CCF-A|2025-10|<a href="https://QiTianyu-0403.github.io/slides/CCS2025.pdf" target="_blank"><b>Slide</b></a>|
 
-**Tianyu Qi**, Lei Xue, Yufeng Zhan, Xiaobo Ma
+{{ publication_author }}, Lei Xue<sup title="Corresponding author">†</sup>, Yufeng Zhan, Xiaobo Ma
 </div>
 </div>
 
@@ -171,7 +175,7 @@ Haosong Peng\*, **Tianyu Qi\***, Yufeng Zhan, Hao Li, Yalun Dai, Yuanqing Xia
 
 ---
 
-**Tianyu Qi**, Yufeng Zhan, Peng Li, Yuanqing Xia
+{{ publication_author }}, Yufeng Zhan<sup title="Corresponding author">†</sup>, Peng Li, Yuanqing Xia
 </div>
 </div>
 
@@ -188,7 +192,7 @@ Arxiv
 
 ---
 
-Kaihui Chen, Hao Yi, Qingyang Li, **Tianyu Qi**, Yulan Hu, Fuzheng Zhang
+Kaihui Chen, Hao Yi, Qingyang Li, {{ publication_author }}, Yulan Hu, Fuzheng Zhang<sup title="Corresponding author">†</sup>
 </div>
 </div>
 
@@ -204,7 +208,7 @@ Kaihui Chen, Hao Yi, Qingyang Li, **Tianyu Qi**, Yulan Hu, Fuzheng Zhang
 
 |CCF-A|2024-05|<a href="https://QiTianyu-0403.github.io/slides/INFOCOM_2024.pdf" target="_blank"><b>Slide</b></a>|
 
-**Tianyu Qi**, Yufeng Zhan, Peng Li, Yuanqing Xia
+{{ publication_author }}, Yufeng Zhan<sup title="Corresponding author">†</sup>, Peng Li, Yuanqing Xia
 </div>
 </div>
 
@@ -220,7 +224,7 @@ Kaihui Chen, Hao Yi, Qingyang Li, **Tianyu Qi**, Yulan Hu, Fuzheng Zhang
 
 |CCF-B|2023-07|<a href="https://QiTianyu-0403.github.io/slides/ICDCS2023_slide.pdf" target="_blank"><b>Slide</b></a>|
 
-**Tianyu Qi**, Yufeng Zhan, Peng Li, Jingcai Guo, Yuanqing Xia
+{{ publication_author }}, Yufeng Zhan<sup title="Corresponding author">†</sup>, Peng Li, Jingcai Guo, Yuanqing Xia
 </div>
 </div>
 
@@ -235,15 +239,15 @@ Kaihui Chen, Hao Yi, Qingyang Li, **Tianyu Qi**, Yulan Hu, Fuzheng Zhang
 
 |CAA-A|2022-07|<a href="https://QiTianyu-0403.github.io/slides/CCC2022_slide.pdf" target="_blank"><b>Slide</b></a>|
 
-**Tianyu Qi**, Hongwei Zhang, Yufeng Zhan, Yuanqing Xia
+{{ publication_author }}, Hongwei Zhang, Yufeng Zhan<sup title="Corresponding author">†</sup>, Yuanqing Xia
 </div>
 </div>
 
 ### Patents
 {: id="-patents"}
-- [An edge intelligent optimization method and device](https://pss-system.cponline.cnipa.gov.cn/documents/detail?prevPageTit=changgui)(issued), Yufeng Zhan, Jiasheng Wang, **Tianyu Qi**, Dihua Zhai, Yuan Zhang, Chuge Wu, Yuanqing Xia, 2023.01.24, CN115357402B
-- [A cloud-edge-device collaborative federated learning intelligent optimization method and device](https://pss-system.cponline.cnipa.gov.cn/documents/detail?prevPageTit=changgui)(filed), Yufeng Zhan, **Tianyu Qi**, Dihua Zhai, Yuan Zhang, Chuge Wu, Yuanqing Xia
-- [An edge device image classification method, device, storage medium, and product](https://pss-system.cponline.cnipa.gov.cn/documents/detail?prevPageTit=changgui)(filed), Yufeng Zhan, **Tianyu Qi**, Weiqing Liu, Chuge Wu, Dihua Zhai, Yuan Zhang, Yuanqing Xia
+- [An edge intelligent optimization method and device](https://pss-system.cponline.cnipa.gov.cn/documents/detail?prevPageTit=changgui)(issued), Yufeng Zhan, Jiasheng Wang, {{ publication_author }}, Dihua Zhai, Yuan Zhang, Chuge Wu, Yuanqing Xia, 2023.01.24, CN115357402B
+- [A cloud-edge-device collaborative federated learning intelligent optimization method and device](https://pss-system.cponline.cnipa.gov.cn/documents/detail?prevPageTit=changgui)(filed), Yufeng Zhan, {{ publication_author }}, Dihua Zhai, Yuan Zhang, Chuge Wu, Yuanqing Xia
+- [An edge device image classification method, device, storage medium, and product](https://pss-system.cponline.cnipa.gov.cn/documents/detail?prevPageTit=changgui)(filed), Yufeng Zhan, {{ publication_author }}, Weiqing Liu, Chuge Wu, Dihua Zhai, Yuan Zhang, Yuanqing Xia
 {: .detail-list}
 <!-- - [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020** -->
 
